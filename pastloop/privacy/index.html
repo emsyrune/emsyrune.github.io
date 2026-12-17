@@ -11,7 +11,7 @@
   <main>
     <p class="lang"><a href="/pastloop/privacy/en/">English</a></p>
     <h1>Informativa sulla privacy di Pastloop</h1>
-    <p class="muted">Ultimo aggiornamento: 20 novembre 2026</p>
+    <p class="muted">Ultimo aggiornamento: 17 dicembre 2026</p>
 
     <p>Pastloop è un rompicapo per iPhone e Android pubblicato da <a href="/">Emsy Rune</a>. Questa pagina spiega quali dati usa l'app, perché, e come potete decidere voi.</p>
 
@@ -19,7 +19,7 @@
     <ul>
       <li>Non chiediamo di creare un account e non chiediamo email o altri dati di contatto.</li>
       <li>Il gioco salva record, aiuti e impostazioni sul vostro telefono.</li>
-      <li>La <strong>classifica mondiale</strong> è facoltativa: solo se scegliete «Partecipa», il vostro nome di Game Center (iPhone) o Play Games (Android) e il vostro record vengono salvati su un nostro database (Google Firebase) e mostrati a tutti i giocatori. Potete uscirne quando volete.</li>
+      <li>La <strong>classifica mondiale</strong> è facoltativa: solo se scegliete «Partecipa», il vostro nome di Game Center (iPhone) o Play Games (Android), il vostro record e il risultato della sfida del giorno vengono salvati su un nostro database (Google Firebase) e mostrati a tutti i giocatori. Potete uscirne quando volete.</li>
       <li>L'app è gratuita grazie alla pubblicità di <strong>Google AdMob</strong>: video con premio, che partono solo quando scegliete di guardarli, e un banner nella schermata iniziale e a fine partita (mai durante il gioco). In Europa gli annunci personalizzati compaiono solo se date il consenso.</li>
     </ul>
 
@@ -27,16 +27,18 @@
     <p>Marco Vita, che pubblica le app con il nome Emsy Rune. Contatto: <a href="mailto:emsyrune@gmail.com">emsyrune@gmail.com</a>.</p>
 
     <h2>Dati salvati sul vostro telefono</h2>
-    <p>L'app salva sul dispositivo il vostro record, gli aiuti disponibili (Anteprima, Congela, Annulla), la partita in corso e le impostazioni (suoni, vibrazione, lingua). Questi dati restano sul telefono e si cancellano disinstallando l'app. Solo il record, e solo se partecipate alla classifica, viene anche inviato al nostro database (vedi sotto).</p>
+    <p>L'app salva sul dispositivo il vostro record, gli aiuti disponibili (Congela, Annulla), la partita in corso, la sfida del giorno (partita, risultato e posto) e le impostazioni (suoni, vibrazione, lingua). Questi dati restano sul telefono e si cancellano disinstallando l'app. Solo il record e il risultato della sfida del giorno, e solo se partecipate alla classifica, vengono anche inviati al nostro database (vedi sotto).</p>
 
     <h2 id="classifica">Classifica mondiale (facoltativa)</h2>
     <p>La classifica confronta i record dei giocatori su iPhone e Android. Per entrarci accedete con <strong>Game Center</strong> (Apple) su iPhone o <strong>Play Games</strong> (Google) su Android; poi il gioco vi chiede se volete partecipare. Usiamo <strong>Google Firebase</strong> (Firebase Authentication e Cloud Firestore, fornito da Google Ireland Limited e Google LLC, con il database in Europa):</p>
     <ul>
       <li>quando accedete, Firebase Authentication crea un <strong>identificativo</strong> collegato al vostro account Game Center o Play Games, insieme al vostro nome, che serve a riconoscervi tra un avvio e l'altro;</li>
-      <li>solo se scegliete «Partecipa», nel database della classifica salviamo il vostro <strong>nome</strong> di Game Center o Play Games (il nome pubblico che avete scelto lì) e il vostro <strong>record</strong> (il numero massimo di gemme). Se scegliete «Non ora», nome e record non entrano in classifica.</li>
+      <li>solo se scegliete «Partecipa», nel database della classifica salviamo il vostro <strong>nome</strong> di Game Center o Play Games (il nome pubblico che avete scelto lì) e il vostro <strong>record</strong> (il numero massimo di gemme);</li>
+      <li>se partecipate e giocate la <strong>sfida del giorno</strong>, salviamo anche il vostro nome e le gemme prese in quella sfida, una volta al giorno, nella classifica di quel giorno.</li>
     </ul>
-    <p>Nome e record sono <strong>visibili a tutti</strong> i giocatori di Pastloop nella classifica. Non salviamo email, numero di telefono, posizione né altri dati del vostro account Apple o Google. L'accesso a Game Center e Play Games è gestito da Apple e da Google secondo le loro informative.</p>
-    <p>Per uscire dalla classifica toccate <strong>Esci dalla classifica</strong> nella pagina Classifica: nome e record vengono cancellati subito dal database. L'identificativo di accesso resta in Firebase Authentication finché non ci chiedete di cancellarlo scrivendo a <a href="mailto:emsyrune@gmail.com">emsyrune@gmail.com</a>. Il nome si cambia dalle impostazioni di Game Center o Play Games e si aggiorna in classifica alla prossima apertura del gioco.</p>
+    <p>Se scegliete «Non ora», nome, record e risultati della sfida non entrano in classifica.</p>
+    <p>Nome, record e risultati della sfida sono <strong>visibili a tutti</strong> i giocatori di Pastloop nella classifica. Non salviamo email, numero di telefono, posizione né altri dati del vostro account Apple o Google. L'accesso a Game Center e Play Games è gestito da Apple e da Google secondo le loro informative.</p>
+    <p>Per uscire dalla classifica toccate <strong>Esci dalla classifica</strong> nella pagina Classifica: nome, record e risultato della sfida di oggi vengono cancellati subito dal database; i risultati delle sfide dei giorni passati restano nella classifica di quei giorni, e potete chiederci di cancellarli scrivendo a <a href="mailto:emsyrune@gmail.com">emsyrune@gmail.com</a>. L'identificativo di accesso resta in Firebase Authentication finché non ci chiedete di cancellarlo scrivendo a <a href="mailto:emsyrune@gmail.com">emsyrune@gmail.com</a>. Il nome si cambia dalle impostazioni di Game Center o Play Games e si aggiorna in classifica alla prossima apertura del gioco.</p>
 
     <h2>Pubblicità: Google AdMob</h2>
     <p>Per i video con premio (continuare dopo una partita persa o ricevere un aiuto) e per il banner nella schermata iniziale e a fine partita l'app usa Google AdMob, fornito da Google Ireland Limited (per lo Spazio economico europeo) e da Google LLC. Quando l'app chiede un annuncio, Google può raccogliere:</p>
@@ -63,7 +65,7 @@
     <p>Google (per AdMob e Firebase) può trattare i dati anche fuori dall'UE, per esempio negli Stati Uniti, con le garanzie previste dal GDPR (EU-US Data Privacy Framework e clausole contrattuali standard).</p>
 
     <h2>Conservazione</h2>
-    <p>Nome e record della classifica restano finché partecipate; uscendo dalla classifica vengono cancellati subito. L'identificativo di accesso resta finché non ci chiedete di cancellarlo. I dati sul telefono restano finché non disinstallate l'app. Per i dati raccolti da Google per la pubblicità valgono i tempi indicati nella sua informativa.</p>
+    <p>Nome e record della classifica restano finché partecipate; uscendo dalla classifica vengono cancellati subito, insieme al risultato della sfida di oggi. I risultati delle sfide dei giorni passati restano finché non ci chiedete di cancellarli. L'identificativo di accesso resta finché non ci chiedete di cancellarlo. I dati sul telefono restano finché non disinstallate l'app. Per i dati raccolti da Google per la pubblicità valgono i tempi indicati nella sua informativa.</p>
 
     <h2>Minori</h2>
     <p>Pastloop non è pensato in modo specifico per i bambini e non raccogliamo consapevolmente dati di minori di 14 anni. Se pensate che sia successo, scriveteci.</p>
