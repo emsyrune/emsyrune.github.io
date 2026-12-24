@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>MemoGarden · Sei invitato in un giardino · You’re invited</title>
+  <meta name="description" content="Invito a un giardino di MemoGarden · Invitation to a MemoGarden garden." />
+  <link rel="stylesheet" href="/style.css" />
+  <style>
+    .btn { display: block; margin: 12px 0; padding: 14px 18px; border-radius: 999px; background: #2e7d32; color: #fff; text-align: center; font-weight: 700; text-decoration: none; }
+    .code { font-size: 1.4rem; letter-spacing: .2em; font-weight: 700; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sei invitato in un giardino</h1>
+    <p>Un giardino di MemoGarden raccoglie i ricordi di un evento: li pianti sul posto e vedi quelli degli altri.</p>
+
+    <div id="invite" hidden>
+      <a class="btn" id="open">Apri in MemoGarden · Open in MemoGarden</a>
+      <p>Il codice del giardino · Garden code: <span class="code" id="code"></span></p>
+      <p class="muted">Se non si apre nulla, installa l’app e poi inquadra di nuovo il QR, oppure scrivi il codice in Esplora → Giardini.</p>
+    </div>
+    <p id="missing" hidden>Questo link non contiene un invito valido. · This link holds no valid invitation.</p>
+
+    <h2>Non hai ancora l’app?</h2>
+    <a class="btn" href="https://apps.apple.com/app/id6826130676">Scarica per iPhone · Get it for iPhone</a>
+    <p class="muted">Su Android l’app è ancora in prova: arriva presto. · The Android app is still being tested.</p>
+
+    <h2>You’re invited to a garden</h2>
+    <p>A MemoGarden garden collects the memories of an event: plant them on the spot and see everyone else’s. If nothing opens, install the app and scan the QR code again, or type the code in Explore → Gardens.</p>
+  </main>
+  <footer><a href="/memogarden/">MemoGarden</a> · <a href="/memogarden/privacy/">Privacy</a> · <a href="/memogarden/terms/">Termini</a></footer>
+  <script>
+    // Il codice arriva dall'indirizzo: si usa solo se ha esattamente la forma attesa.
+    var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+    if (/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{10}$/.test(code)) {
+      document.getElementById('code').textContent = code;
+      document.getElementById('open').href = 'memogardenapp://garden-join/' + code;
+      document.getElementById('invite').hidden = false;
+    } else {
+      document.getElementById('missing').hidden = false;
+    }
+  </script>
+</body>
+</html>
